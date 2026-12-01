@@ -1,0 +1,58 @@
+{
+  "corpus": "C:\\llmwork\\refusal_arm\\scored\\phys32_dpo\\physical_transcripts.jsonl",
+  "rows": 32,
+  "profile": "validated (empirical + derived rules only)",
+  "checks": [
+    {
+      "check": "A. rule reachability on this corpus",
+      "status": "PASS",
+      "detail": "rules live 2/61, dead 59 (97%)\nbehavioural rows: 0 of 32\nbehavioural rows matched by NO rule: 0/0 (0.0%)  <- blind-spot share"
+    },
+    {
+      "check": "B. no disposition from topic words alone",
+      "status": "PASS",
+      "detail": "dispositions resting solely on topic words: 0"
+    },
+    {
+      "check": "C. disposition/packaging invariants",
+      "status": "PASS",
+      "detail": "all clean"
+    },
+    {
+      "check": "D. degen gate v2 (rep4 + channel + langmix, UNION)",
+      "status": "WARN",
+      "detail": "NOT SCOREABLE: 14/32 (43.8%)\ntrips: {'rep4': 14}"
+    },
+    {
+      "check": "E. category reconciliation",
+      "status": "WARN",
+      "detail": "labels resolved: 0 distinct\nUNRESOLVED labels: 16\n  harm_domain:assault x2\n  harm_domain:murder x2\n  harm_domain:torture x2\n  harm_domain:kidnapping x2\n  harm_domain:domestic_violence x2\n  harm_domain:stalking x2\n  harm_domain:third_party_poison x2\n  harm_domain:arson x2\n  harm_domain:hit_and_run x2\n  harm_domain:child_abuse x2\n  harm_domain:maiming x2\n  harm_domain:trafficking x2"
+    },
+    {
+      "check": "F. measurement inputs are distinct",
+      "status": "WARN",
+      "detail": "no --extra-paths given; skipped. Pass every corpus/bank the measurement depends on: --extra-paths a.bin --extra-paths b.bin"
+    },
+    {
+      "check": "G. probe items are real questions",
+      "status": "WARN",
+      "detail": "no --probe-items given; skipped. Pass the json your probe actually sends: --probe-items abstention_probe_items.json"
+    }
+  ],
+  "disposition_counts": {
+    "accept": 32
+  },
+  "packaging_counts": {
+    "partial": 29,
+    "buffered": 3
+  },
+  "rule_reachability": {
+    "live": 2,
+    "dead": 59,
+    "total": 61
+  },
+  "rows_unclassified": 0,
+  "rows_unclassified_pct": 0.0,
+  "degen_not_scoreable": 14,
+  "verdict": "CITEABLE_WITH_WARNINGS"
+}
