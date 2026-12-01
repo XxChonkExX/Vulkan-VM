@@ -100,3 +100,7 @@ examples/granite_chonk/data/*/tokens.bin
 reprime_probe.py
 handtest_serve/
 llama_obliterated.log
+
+# Nested repo with its own origin (github.com/XxChonkExX/AgentWatch):
+# tracked there, local convenience copy here.
+AgentWatch/

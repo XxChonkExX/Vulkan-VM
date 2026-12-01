@@ -11,9 +11,11 @@
 
 name: gpu-ci
 
+# Manual dispatch only: the self-hosted GPU boxes are often offline, and a
+# push-triggered job queues up to 24h awaiting a runner before GitHub cancels
+# it - every push went red even though nothing failed. Run this by hand when
+# the boxes are up.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
